@@ -2,12 +2,12 @@ package main
 
 import "fmt"
 
+func describePerson(name string, age int, height float64) string {
+	heightMeters := height / 100
+	return fmt.Sprintf("Imie: %v, Wiek: %v, Wzrost: %.2f m", name, age, heightMeters)
+}
+
 func main() {
 
-	name := "Ola"
-	age := 15
-	height := 152.4
-
-	fmt.Println("Imie i wiek:", name, age)
-	fmt.Printf("Imie: %v, Wiek: %v, Wzrost: %v cm\n", name, age, height)
+	fmt.Println(describePerson("Ola", 15, 152.4))
 }
